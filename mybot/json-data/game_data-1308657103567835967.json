@@ -1,0 +1,442 @@
+{
+  "baucua": {
+    "jackpot": "1000000",
+    "history": []
+  },
+  "chanle": {
+    "jackpot": "1000000",
+    "history": []
+  },
+  "taixiu": {
+    "activeThreads": [],
+    "history": [
+      {
+        "dice": [
+          5,
+          1,
+          1
+        ],
+        "total": 7,
+        "result": "xiu",
+        "timestamp": 1757845314020
+      },
+      {
+        "dice": [
+          3,
+          4,
+          5
+        ],
+        "total": 12,
+        "result": "tai",
+        "timestamp": 1757841701006
+      },
+      {
+        "dice": [
+          3,
+          6,
+          4
+        ],
+        "total": 13,
+        "result": "tai",
+        "timestamp": 1757838088018
+      },
+      {
+        "dice": [
+          3,
+          1,
+          6
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757834475328
+      },
+      {
+        "dice": [
+          2,
+          2,
+          5
+        ],
+        "total": 9,
+        "result": "xiu",
+        "timestamp": 1757828428022
+      },
+      {
+        "dice": [
+          6,
+          6,
+          6
+        ],
+        "total": 18,
+        "result": "tai",
+        "timestamp": 1757824815010
+      },
+      {
+        "dice": [
+          1,
+          2,
+          2
+        ],
+        "total": 5,
+        "result": "xiu",
+        "timestamp": 1757821202035
+      },
+      {
+        "dice": [
+          2,
+          3,
+          2
+        ],
+        "total": 7,
+        "result": "xiu",
+        "timestamp": 1757817589002
+      },
+      {
+        "dice": [
+          4,
+          3,
+          2
+        ],
+        "total": 9,
+        "result": "xiu",
+        "timestamp": 1757813976021
+      },
+      {
+        "dice": [
+          5,
+          3,
+          6
+        ],
+        "total": 14,
+        "result": "tai",
+        "timestamp": 1757810363013
+      },
+      {
+        "dice": [
+          1,
+          6,
+          1
+        ],
+        "total": 8,
+        "result": "xiu",
+        "timestamp": 1757806750020
+      },
+      {
+        "dice": [
+          2,
+          5,
+          3
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757803137012
+      },
+      {
+        "dice": [
+          5,
+          3,
+          5
+        ],
+        "total": 13,
+        "result": "tai",
+        "timestamp": 1757799524028
+      },
+      {
+        "dice": [
+          4,
+          4,
+          3
+        ],
+        "total": 11,
+        "result": "tai",
+        "timestamp": 1757795911010
+      },
+      {
+        "dice": [
+          5,
+          4,
+          1
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757792298027
+      },
+      {
+        "dice": [
+          5,
+          1,
+          5
+        ],
+        "total": 11,
+        "result": "tai",
+        "timestamp": 1757788685001
+      },
+      {
+        "dice": [
+          4,
+          5,
+          1
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757785072030
+      },
+      {
+        "dice": [
+          2,
+          3,
+          4
+        ],
+        "total": 9,
+        "result": "xiu",
+        "timestamp": 1757781459004
+      },
+      {
+        "dice": [
+          4,
+          4,
+          2
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757777846053
+      }
+    ],
+    "jackpot": "1000000",
+    "players": {}
+  },
+  "vietlott655": {
+    "activeThreads": [],
+    "jackpot": "1000000",
+    "history": [
+      {
+        "mainNumbers": [
+          16,
+          19,
+          29,
+          38,
+          42,
+          47
+        ],
+        "extraNumber": 14,
+        "timestamp": 1757845314002
+      },
+      {
+        "mainNumbers": [
+          16,
+          21,
+          26,
+          30,
+          35,
+          52
+        ],
+        "extraNumber": 11,
+        "timestamp": 1757841701081
+      },
+      {
+        "mainNumbers": [
+          8,
+          11,
+          13,
+          16,
+          26,
+          43
+        ],
+        "extraNumber": 10,
+        "timestamp": 1757838088000
+      },
+      {
+        "mainNumbers": [
+          2,
+          14,
+          27,
+          35,
+          38,
+          53
+        ],
+        "extraNumber": 20,
+        "timestamp": 1757834475381
+      },
+      {
+        "mainNumbers": [
+          2,
+          27,
+          31,
+          34,
+          35,
+          46
+        ],
+        "extraNumber": 32,
+        "timestamp": 1757828428009
+      },
+      {
+        "mainNumbers": [
+          14,
+          28,
+          29,
+          40,
+          46,
+          55
+        ],
+        "extraNumber": 32,
+        "timestamp": 1757824815067
+      },
+      {
+        "mainNumbers": [
+          3,
+          15,
+          19,
+          33,
+          45,
+          51
+        ],
+        "extraNumber": 8,
+        "timestamp": 1757821202016
+      },
+      {
+        "mainNumbers": [
+          11,
+          14,
+          35,
+          39,
+          45,
+          51
+        ],
+        "extraNumber": 50,
+        "timestamp": 1757817589079
+      },
+      {
+        "mainNumbers": [
+          6,
+          16,
+          30,
+          39,
+          40,
+          51
+        ],
+        "extraNumber": 3,
+        "timestamp": 1757813976003
+      },
+      {
+        "mainNumbers": [
+          1,
+          2,
+          12,
+          17,
+          19,
+          32
+        ],
+        "extraNumber": 35,
+        "timestamp": 1757810363065
+      },
+      {
+        "mainNumbers": [
+          6,
+          11,
+          15,
+          30,
+          45,
+          51
+        ],
+        "extraNumber": 24,
+        "timestamp": 1757806750001
+      },
+      {
+        "mainNumbers": [
+          2,
+          11,
+          24,
+          48,
+          49,
+          50
+        ],
+        "extraNumber": 44,
+        "timestamp": 1757803137068
+      },
+      {
+        "mainNumbers": [
+          9,
+          15,
+          19,
+          36,
+          48,
+          49
+        ],
+        "extraNumber": 51,
+        "timestamp": 1757799524016
+      },
+      {
+        "mainNumbers": [
+          3,
+          6,
+          13,
+          16,
+          22,
+          45
+        ],
+        "extraNumber": 51,
+        "timestamp": 1757795911061
+      },
+      {
+        "mainNumbers": [
+          1,
+          18,
+          28,
+          33,
+          38,
+          42
+        ],
+        "extraNumber": 48,
+        "timestamp": 1757792298014
+      },
+      {
+        "mainNumbers": [
+          6,
+          9,
+          18,
+          27,
+          33,
+          36
+        ],
+        "extraNumber": 8,
+        "timestamp": 1757788685058
+      },
+      {
+        "mainNumbers": [
+          4,
+          35,
+          39,
+          40,
+          48,
+          50
+        ],
+        "extraNumber": 32,
+        "timestamp": 1757785072015
+      },
+      {
+        "mainNumbers": [
+          7,
+          11,
+          19,
+          24,
+          44,
+          46
+        ],
+        "extraNumber": 4,
+        "timestamp": 1757781459058
+      },
+      {
+        "mainNumbers": [
+          3,
+          14,
+          18,
+          39,
+          47,
+          48
+        ],
+        "extraNumber": 12,
+        "timestamp": 1757777846005
+      }
+    ],
+    "players": {}
+  }
+}

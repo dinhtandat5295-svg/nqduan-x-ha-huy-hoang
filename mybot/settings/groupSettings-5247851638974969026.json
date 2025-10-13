@@ -1,0 +1,29 @@
+{
+  "1408993313267038009": {
+    "nameGroup": "Bot ghẻ (by bi)",
+    "adminList": {},
+    "muteList": {},
+    "activeBot": false,
+    "activeGame": false,
+    "welcomeGroup": false,
+    "byeGroup": false,
+    "antiSpam": false,
+    "filterBadWords": false,
+    "removeLinks": false,
+    "learnEnabled": false,
+    "replyEnabled": false,
+    "onlyText": false,
+    "memberApprove": false,
+    "antiNude": false,
+    "allowSticker": false,
+    "enableDownload": false,
+    "autoReplyCommand": false,
+    "whiteList": {},
+    "antiUndo": false,
+    "sendtext": false,
+    "removeTags": false,
+    "antiMention": false,
+    "enableSetup": false,
+    "sendTask": false
+  }
+}

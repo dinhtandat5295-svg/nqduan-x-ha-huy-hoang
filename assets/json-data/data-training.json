@@ -1,0 +1,21 @@
+{
+  "9027374089517731976": {
+    "nameGroup": "test",
+    "listTrain": {}
+  },
+  "3620872594271809447": {
+    "nameGroup": "RootJS-Bot Team ( 2 thằng gay - Bọ)",
+    "listTrain": {}
+  },
+  "8971065027806817129": {
+    "nameGroup": "Bot Zép Lào🩴",
+    "listTrain": {
+      "👉 Dùng @3q danhboss để tiến hành đánh Boss": [
+        {
+          "response": "@3q danhboss",
+          "isTemporary": false
+        }
+      ]
+    }
+  }
+}

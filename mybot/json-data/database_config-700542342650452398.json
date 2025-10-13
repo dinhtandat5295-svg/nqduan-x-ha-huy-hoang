@@ -1,0 +1,11 @@
+{
+  "nameServer": "Bé Bii",
+  "host": "localhost",
+  "user": "root",
+  "password": "",
+  "database": "700542342650452398",
+  "port": 3306,
+  "tablePlayerZalo": "players_zalo",
+  "tableAccount": "account",
+  "dailyReward": 100000000000
+}

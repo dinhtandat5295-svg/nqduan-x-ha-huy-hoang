@@ -1,0 +1,11 @@
+{
+  "nameServer": "Trần Thế Tuyên",
+  "host": "localhost",
+  "user": "root",
+  "password": "",
+  "database": "8892113553107580017",
+  "port": 3306,
+  "tablePlayerZalo": "players_zalo",
+  "tableAccount": "account",
+  "dailyReward": 100000000000
+}

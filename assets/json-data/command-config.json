@@ -1,0 +1,12 @@
+{
+  "commands": [
+    {
+      "name": "download",
+      "countdown": 2
+    },
+    {
+      "name": "autoreply",
+      "countdown": 1
+    }
+  ]
+}

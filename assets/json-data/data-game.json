@@ -1,0 +1,1018 @@
+{
+  "taixiu": {
+    "activeThreads": [
+      "7136581543417883508",
+      "7547766606342002113",
+      "3572455246389862637",
+      "2623268820341471469",
+      "5976083172014933605",
+      "7009004318369177294",
+      "4156862602000724538",
+      "2782585688836128791",
+      "9010962863902002055",
+      "4205296019327133720",
+      "2381068231148028445"
+    ],
+    "history": [
+      {
+        "dice": [
+          3,
+          4,
+          6
+        ],
+        "total": 13,
+        "result": "tai",
+        "timestamp": 1757845340007
+      },
+      {
+        "dice": [
+          1,
+          4,
+          5
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757841727481
+      },
+      {
+        "dice": [
+          4,
+          2,
+          4
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757838114025
+      },
+      {
+        "dice": [
+          4,
+          3,
+          3
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757834501441
+      },
+      {
+        "dice": [
+          3,
+          2,
+          2
+        ],
+        "total": 7,
+        "result": "xiu",
+        "timestamp": 1757826787016
+      },
+      {
+        "dice": [
+          2,
+          1,
+          4
+        ],
+        "total": 7,
+        "result": "xiu",
+        "timestamp": 1757823174002
+      },
+      {
+        "dice": [
+          1,
+          2,
+          6
+        ],
+        "total": 9,
+        "result": "xiu",
+        "timestamp": 1757819560018
+      },
+      {
+        "dice": [
+          2,
+          2,
+          5
+        ],
+        "total": 9,
+        "result": "xiu",
+        "timestamp": 1757815947010
+      },
+      {
+        "dice": [
+          2,
+          5,
+          5
+        ],
+        "total": 12,
+        "result": "tai",
+        "timestamp": 1757812334033
+      },
+      {
+        "dice": [
+          4,
+          6,
+          1
+        ],
+        "total": 11,
+        "result": "tai",
+        "timestamp": 1757808721440
+      },
+      {
+        "dice": [
+          4,
+          4,
+          2
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757805109003
+      },
+      {
+        "dice": [
+          3,
+          6,
+          4
+        ],
+        "total": 13,
+        "result": "tai",
+        "timestamp": 1757801496014
+      },
+      {
+        "dice": [
+          4,
+          4,
+          5
+        ],
+        "total": 13,
+        "result": "tai",
+        "timestamp": 1757797883007
+      },
+      {
+        "dice": [
+          1,
+          6,
+          3
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757794270031
+      },
+      {
+        "dice": [
+          2,
+          1,
+          3
+        ],
+        "total": 6,
+        "result": "xiu",
+        "timestamp": 1757790657004
+      },
+      {
+        "dice": [
+          5,
+          2,
+          3
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757787044022
+      },
+      {
+        "dice": [
+          6,
+          6,
+          3
+        ],
+        "total": 15,
+        "result": "tai",
+        "timestamp": 1757782377014
+      },
+      {
+        "dice": [
+          3,
+          2,
+          5
+        ],
+        "total": 10,
+        "result": "xiu",
+        "timestamp": 1757778764024
+      },
+      {
+        "dice": [
+          4,
+          6,
+          2
+        ],
+        "total": 12,
+        "result": "tai",
+        "timestamp": 1757775151005
+      },
+      {
+        "dice": [
+          4,
+          5,
+          3
+        ],
+        "total": 12,
+        "result": "tai",
+        "timestamp": 1757771538030
+      }
+    ],
+    "jackpot": "1534213155751069.6",
+    "players": {}
+  },
+  "chanle": {
+    "jackpot": "34651692723453.98114045376637439926048412866293647244467317205004507356662599124026",
+    "history": [
+      {
+        "dice": [
+          5,
+          1,
+          2
+        ],
+        "total": 8,
+        "result": "chan",
+        "timestamp": 1749021328156
+      },
+      {
+        "dice": [
+          4,
+          4,
+          6
+        ],
+        "total": 14,
+        "result": "chan",
+        "timestamp": 1749021347819
+      },
+      {
+        "dice": [
+          3,
+          4,
+          2
+        ],
+        "total": 9,
+        "result": "le",
+        "timestamp": 1749021357286
+      },
+      {
+        "dice": [
+          2,
+          2,
+          3
+        ],
+        "total": 7,
+        "result": "le",
+        "timestamp": 1749021362565
+      },
+      {
+        "dice": [
+          6,
+          2,
+          2
+        ],
+        "total": 10,
+        "result": "chan",
+        "timestamp": 1749021364855
+      },
+      {
+        "dice": [
+          5,
+          1,
+          3
+        ],
+        "total": 9,
+        "result": "le",
+        "timestamp": 1749021370180
+      },
+      {
+        "dice": [
+          5,
+          4,
+          2
+        ],
+        "total": 11,
+        "result": "le",
+        "timestamp": 1749021379212
+      },
+      {
+        "dice": [
+          3,
+          4,
+          6
+        ],
+        "total": 13,
+        "result": "le",
+        "timestamp": 1749021380777
+      },
+      {
+        "dice": [
+          6,
+          5,
+          6
+        ],
+        "total": 17,
+        "result": "le",
+        "timestamp": 1749021392327
+      },
+      {
+        "dice": [
+          3,
+          2,
+          6
+        ],
+        "total": 11,
+        "result": "le",
+        "timestamp": 1749021395138
+      },
+      {
+        "dice": [
+          4,
+          1,
+          1
+        ],
+        "total": 6,
+        "result": "chan",
+        "timestamp": 1749021402836
+      },
+      {
+        "dice": [
+          6,
+          6,
+          3
+        ],
+        "total": 15,
+        "result": "le",
+        "timestamp": 1749021405440
+      },
+      {
+        "dice": [
+          1,
+          1,
+          3
+        ],
+        "total": 5,
+        "result": "le",
+        "timestamp": 1749021416810
+      },
+      {
+        "dice": [
+          1,
+          3,
+          6
+        ],
+        "total": 10,
+        "result": "chan",
+        "timestamp": 1749021442459
+      },
+      {
+        "dice": [
+          1,
+          2,
+          4
+        ],
+        "total": 7,
+        "result": "le",
+        "timestamp": 1749021486989
+      },
+      {
+        "dice": [
+          5,
+          1,
+          2
+        ],
+        "total": 8,
+        "result": "chan",
+        "timestamp": 1749021499693
+      },
+      {
+        "dice": [
+          1,
+          2,
+          5
+        ],
+        "total": 8,
+        "result": "chan",
+        "timestamp": 1749021513159
+      },
+      {
+        "dice": [
+          4,
+          3,
+          4
+        ],
+        "total": 11,
+        "result": "le",
+        "timestamp": 1749021539396
+      },
+      {
+        "dice": [
+          6,
+          6,
+          1
+        ],
+        "total": 13,
+        "result": "le",
+        "timestamp": 1749021724957
+      },
+      {
+        "dice": [
+          1,
+          1,
+          4
+        ],
+        "total": 6,
+        "result": "chan",
+        "timestamp": 1751926343578
+      }
+    ]
+  },
+  "baucua": {
+    "jackpot": "1246600",
+    "history": []
+  },
+  "vietlott655": {
+    "activeThreads": [],
+    "jackpot": "4276000",
+    "history": [
+      {
+        "mainNumbers": [
+          2,
+          7,
+          12,
+          26,
+          36,
+          42
+        ],
+        "extraNumber": 9,
+        "timestamp": 1757845340097
+      },
+      {
+        "mainNumbers": [
+          8,
+          10,
+          11,
+          19,
+          21,
+          47
+        ],
+        "extraNumber": 15,
+        "timestamp": 1757841727461
+      },
+      {
+        "mainNumbers": [
+          1,
+          2,
+          10,
+          11,
+          21,
+          48
+        ],
+        "extraNumber": 47,
+        "timestamp": 1757838114008
+      },
+      {
+        "mainNumbers": [
+          4,
+          5,
+          27,
+          39,
+          40,
+          42
+        ],
+        "extraNumber": 54,
+        "timestamp": 1757834501503
+      },
+      {
+        "mainNumbers": [
+          6,
+          22,
+          31,
+          32,
+          39,
+          53
+        ],
+        "extraNumber": 11,
+        "timestamp": 1757826787001
+      },
+      {
+        "mainNumbers": [
+          11,
+          35,
+          36,
+          40,
+          44,
+          52
+        ],
+        "extraNumber": 33,
+        "timestamp": 1757823174069
+      },
+      {
+        "mainNumbers": [
+          8,
+          13,
+          32,
+          38,
+          49,
+          52
+        ],
+        "extraNumber": 45,
+        "timestamp": 1757819560003
+      },
+      {
+        "mainNumbers": [
+          16,
+          26,
+          27,
+          36,
+          37,
+          41
+        ],
+        "extraNumber": 6,
+        "timestamp": 1757815947099
+      },
+      {
+        "mainNumbers": [
+          3,
+          15,
+          19,
+          20,
+          31,
+          49
+        ],
+        "extraNumber": 38,
+        "timestamp": 1757812334013
+      },
+      {
+        "mainNumbers": [
+          14,
+          16,
+          26,
+          41,
+          45,
+          51
+        ],
+        "extraNumber": 42,
+        "timestamp": 1757808721512
+      },
+      {
+        "mainNumbers": [
+          22,
+          23,
+          26,
+          31,
+          36,
+          41
+        ],
+        "extraNumber": 52,
+        "timestamp": 1757805109067
+      },
+      {
+        "mainNumbers": [
+          2,
+          8,
+          12,
+          35,
+          41,
+          45
+        ],
+        "extraNumber": 37,
+        "timestamp": 1757801496001
+      },
+      {
+        "mainNumbers": [
+          12,
+          20,
+          29,
+          36,
+          46,
+          49
+        ],
+        "extraNumber": 21,
+        "timestamp": 1757797883067
+      },
+      {
+        "mainNumbers": [
+          10,
+          32,
+          43,
+          47,
+          50,
+          55
+        ],
+        "extraNumber": 34,
+        "timestamp": 1757794270016
+      },
+      {
+        "mainNumbers": [
+          18,
+          26,
+          30,
+          32,
+          33,
+          39
+        ],
+        "extraNumber": 16,
+        "timestamp": 1757790657054
+      },
+      {
+        "mainNumbers": [
+          3,
+          4,
+          24,
+          44,
+          46,
+          49
+        ],
+        "extraNumber": 10,
+        "timestamp": 1757787044001
+      },
+      {
+        "mainNumbers": [
+          1,
+          7,
+          15,
+          21,
+          25,
+          36
+        ],
+        "extraNumber": 53,
+        "timestamp": 1757782377067
+      },
+      {
+        "mainNumbers": [
+          3,
+          8,
+          42,
+          44,
+          52,
+          54
+        ],
+        "extraNumber": 40,
+        "timestamp": 1757778764003
+      },
+      {
+        "mainNumbers": [
+          6,
+          11,
+          20,
+          23,
+          35,
+          37
+        ],
+        "extraNumber": 52,
+        "timestamp": 1757775151089
+      },
+      {
+        "mainNumbers": [
+          19,
+          20,
+          26,
+          39,
+          41,
+          54
+        ],
+        "extraNumber": 11,
+        "timestamp": 1757771538015
+      }
+    ],
+    "players": {}
+  },
+  "altp": {
+    "activeGames": {
+      "6378086891304712475": {
+        "index": 0,
+        "uid": "771784369546632493",
+        "winnings": 0,
+        "lifeline5050": false,
+        "lifelineCall": false,
+        "lifelineAudience": false,
+        "questions": [
+          {
+            "question": "Diễn viên thủ vai Jack trong Titanic?",
+            "choices": [
+              "Leonardo DiCaprio",
+              "Brad Pitt",
+              "Johnny Depp",
+              "Tom Cruise"
+            ],
+            "answer": 0,
+            "_order": [
+              3,
+              1,
+              0,
+              2
+            ],
+            "_displayChoices": [
+              "Tom Cruise",
+              "Brad Pitt",
+              "Leonardo DiCaprio",
+              "Johnny Depp"
+            ],
+            "_displayCorrect": 2
+          },
+          {
+            "question": "Nhà khoa học khám phá penicillin?",
+            "choices": [
+              "Alexander Fleming",
+              "Louis Pasteur",
+              "Robert Koch",
+              "Joseph Lister"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Tượng Nữ thần Tự do do nước nào tặng Mỹ?",
+            "choices": [
+              "Pháp",
+              "Anh",
+              "Canada",
+              "Ý"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Loại động vật nào là lớn nhất hành tinh?",
+            "choices": [
+              "Cá voi xanh",
+              "Voi châu Phi",
+              "Cá mập trắng",
+              "Hươu cao cổ"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "VĐV bơi lội đoạt 23 HCV Olympic?",
+            "choices": [
+              "Michael Phelps",
+              "Usain Bolt",
+              "Carl Lewis",
+              "Mark Spitz"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Công trình nào là biểu tượng của Ý?",
+            "choices": [
+              "Tháp nghiêng Pisa",
+              "Colosseum",
+              "Đấu trường Verona",
+              "Thánh đường Milan"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Ngày Trái Đất được tổ chức vào?",
+            "choices": [
+              "22/4",
+              "1/4",
+              "5/6",
+              "12/12"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Loài chim nào không biết bay?",
+            "choices": [
+              "Đà điểu",
+              "Chim sẻ",
+              "Đại bàng",
+              "Cò"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Cầu thủ nào giữ kỷ lục ghi bàn World Cup nhiều nhất?",
+            "choices": [
+              "Miroslav Klose",
+              "Ronaldo Nazário",
+              "Pelé",
+              "Gerd Müller"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Đội bóng vô địch World Cup 2018?",
+            "choices": [
+              "Pháp",
+              "Croatia",
+              "Brazil",
+              "Đức"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Khí nào chiếm tỷ lệ nhiều nhất trong không khí Trái Đất?",
+            "choices": [
+              "Nitrogen",
+              "Oxygen",
+              "Carbon Dioxide",
+              "Argon"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Nguyên tố nhẹ nhất?",
+            "choices": [
+              "Hydrogen",
+              "Helium",
+              "Lithium",
+              "Oxygen"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Bộ phim nào đạt doanh thu cao nhất mọi thời đại (2023)?",
+            "choices": [
+              "Avatar",
+              "Avengers: Endgame",
+              "Titanic",
+              "Star Wars: The Force Awakens"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Chất nào làm rỉ sét sắt thép?",
+            "choices": [
+              "Oxygen",
+              "Nitrogen",
+              "Hydrogen",
+              "Helium"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Hố đen đầu tiên được chụp ảnh năm nào?",
+            "choices": [
+              "2019",
+              "2017",
+              "2020",
+              "2015"
+            ],
+            "answer": 0
+          }
+        ],
+        "prevMsgId": 6897644747447,
+        "prevCliMsgId": null
+      },
+      "1917062591267709442": {
+        "index": 0,
+        "uid": "771784369546632493",
+        "winnings": 0,
+        "lifeline5050": false,
+        "lifelineCall": false,
+        "lifelineAudience": false,
+        "questions": [
+          {
+            "question": "Nhà bác học phát minh bóng đèn sợi đốt?",
+            "choices": [
+              "Thomas Edison",
+              "Nikola Tesla",
+              "Albert Einstein",
+              "Isaac Newton"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Bộ vi xử lý đầu tiên của Intel tên là?",
+            "choices": [
+              "4004",
+              "8086",
+              "80386",
+              "Pentium"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Phản ứng hạt nhân xảy ra trong mặt trời là?",
+            "choices": [
+              "Nhiệt hạch",
+              "Phân hạch",
+              "Phóng xạ",
+              "Oxi hóa"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Đảo quốc nào có biểu tượng Merlion?",
+            "choices": [
+              "Singapore",
+              "Malaysia",
+              "Brunei",
+              "Sri Lanka"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Tượng Nữ thần Tự do do nước nào tặng Mỹ?",
+            "choices": [
+              "Pháp",
+              "Anh",
+              "Canada",
+              "Ý"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Nhạc cụ nào có 88 phím?",
+            "choices": [
+              "Piano",
+              "Guitar",
+              "Organ",
+              "Violin"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Chiến tranh thế giới thứ hai kết thúc năm?",
+            "choices": [
+              "1945",
+              "1940",
+              "1939",
+              "1944"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Nhà thơ được mệnh danh \"ông hoàng thơ tình\" Việt Nam?",
+            "choices": [
+              "Xuân Diệu",
+              "Huy Cận",
+              "Chế Lan Viên",
+              "Hàn Mặc Tử"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Chất nào cung cấp năng lượng chủ yếu cho cơ thể?",
+            "choices": [
+              "Carbohydrate",
+              "Protein",
+              "Lipid",
+              "Vitamin"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Thành phần chính của khí đốt tự nhiên?",
+            "choices": [
+              "Methane",
+              "Ethane",
+              "Propane",
+              "Butane"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Quả nào chứa nhiều vitamin C nhất?",
+            "choices": [
+              "Ổi",
+              "Cam",
+              "Táo",
+              "Chuối"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Núi cao nhất thế giới?",
+            "choices": [
+              "Everest",
+              "K2",
+              "Kangchenjunga",
+              "Lhotse"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Khí nào chiếm tỷ lệ nhiều nhất trong không khí Trái Đất?",
+            "choices": [
+              "Nitrogen",
+              "Oxygen",
+              "Carbon Dioxide",
+              "Argon"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "CPU viết tắt của?",
+            "choices": [
+              "Central Processing Unit",
+              "Computer Personal Unit",
+              "Central Personal Unit",
+              "Control Processing Unit"
+            ],
+            "answer": 0
+          },
+          {
+            "question": "Tác phẩm \"Lão Hạc\" do ai viết?",
+            "choices": [
+              "Nam Cao",
+              "Ngô Tất Tố",
+              "Xuân Diệu",
+              "Tố Hữu"
+            ],
+            "answer": 0
+          }
+        ],
+        "prevMsgId": null,
+        "prevCliMsgId": null
+      }
+    }
+  }
+}

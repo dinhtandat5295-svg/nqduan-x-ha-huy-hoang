@@ -1,0 +1,11 @@
+{
+  "nameServer":  "卍                    Khóc Vì Ai                   卍",
+  "host": "localhost",
+  "user": "root",
+  "password": "",
+  "database": "zlbot",
+  "port": 3306,
+  "tablePlayerZalo": "players_zalo",
+  "tableAccount": "account",
+  "dailyReward": 100000000000
+}

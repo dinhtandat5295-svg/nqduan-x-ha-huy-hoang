@@ -1,0 +1,762 @@
+2025-09-11 18:35:51 - Bot started
+2025-09-11 18:35:59 - Bot đã thoát với mã: 3221225786
+2025-09-11 18:35:59 - Failed to stop bot: kill ESRCH
+2025-09-11 18:36:00 - Bot started
+2025-09-11 18:36:00 - Bot restarted
+2025-09-11 18:36:28 - Bot đã thoát với mã: 0
+2025-09-11 18:36:28 - Failed to stop bot: kill ESRCH
+2025-09-11 18:36:29 - Bot started
+2025-09-11 18:36:29 - Bot restarted
+2025-09-11 18:37:04 - Bot đã thoát với mã: 3221225786
+2025-09-11 18:37:04 - Failed to stop bot: kill ESRCH
+2025-09-11 18:37:05 - Bot started
+2025-09-11 18:37:05 - Bot restarted
+2025-09-11 18:38:05 - Bot đã thoát với mã: 0
+2025-09-11 18:38:05 - Failed to stop bot: kill ESRCH
+2025-09-11 18:38:06 - Bot started
+2025-09-11 18:38:06 - Bot restarted
+2025-09-11 18:42:07 - Bot đã thoát với mã: 3221225786
+2025-09-11 18:42:07 - Failed to stop bot: kill ESRCH
+2025-09-11 18:42:08 - Bot started
+2025-09-11 18:42:08 - Bot restarted
+2025-09-11 18:48:47 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/info-service/group-info.js:59:21)
+    at async messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:164:21)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-11 19:36:54 - Bot đã thoát với mã: 0
+2025-09-11 19:36:54 - Failed to stop bot: kill ESRCH
+2025-09-11 19:36:55 - Bot started
+2025-09-11 19:36:55 - Bot restarted
+2025-09-11 19:54:41 - Bot started
+2025-09-11 19:56:21 - Bot đã thoát với mã: 0
+2025-09-11 19:56:21 - Failed to stop bot: kill ESRCH
+2025-09-11 19:56:22 - Bot started
+2025-09-11 19:56:22 - Bot restarted
+2025-09-11 19:58:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/info-service/group-info.js:59:21)
+    at async messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:164:21)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-11 19:59:36 - Bot started
+2025-09-11 20:04:43 - Bot đã thoát với mã: 3221225786
+2025-09-11 20:04:43 - Failed to stop bot: kill ESRCH
+2025-09-11 20:04:44 - Bot started
+2025-09-11 20:04:44 - Bot restarted
+2025-09-11 20:05:43 - Bot đã thoát với mã: 3221225786
+2025-09-11 20:05:43 - Failed to stop bot: kill ESRCH
+2025-09-11 20:05:44 - Bot started
+2025-09-11 20:05:44 - Bot restarted
+2025-09-11 20:07:23 - Bot đã thoát với mã: 3221225786
+2025-09-11 20:07:23 - Failed to stop bot: kill ESRCH
+2025-09-11 20:07:24 - Bot started
+2025-09-11 20:07:24 - Bot restarted
+2025-09-11 20:07:25 - Bot đã thoát với mã: 1
+2025-09-11 20:07:25 - Failed to stop bot: kill ESRCH
+2025-09-11 20:07:26 - Bot started
+2025-09-11 20:07:26 - Bot restarted
+2025-09-11 20:07:26 - Bot đã thoát với mã: 1
+2025-09-11 20:07:26 - Failed to stop bot: kill ESRCH
+2025-09-11 20:07:27 - Bot started
+2025-09-11 20:07:27 - Bot restarted
+2025-09-11 20:08:56 - Bot started
+2025-09-11 20:11:01 - Bot đã thoát với mã: 3221225786
+2025-09-11 20:11:01 - Failed to stop bot: kill ESRCH
+2025-09-11 20:11:02 - Bot started
+2025-09-11 20:11:02 - Bot restarted
+2025-09-11 20:12:17 - Bot đã thoát với mã: 0
+2025-09-11 20:12:17 - Failed to stop bot: kill ESRCH
+2025-09-11 20:12:18 - Bot started
+2025-09-11 20:12:18 - Bot restarted
+2025-09-11 20:15:46 - Bot đã thoát với mã: 3221225786
+2025-09-11 20:15:46 - Failed to stop bot: kill ESRCH
+2025-09-11 20:15:47 - Bot started
+2025-09-11 20:15:47 - Bot restarted
+2025-09-11 20:17:33 - Bot đã thoát với mã: 0
+2025-09-11 20:17:33 - Failed to stop bot: kill ESRCH
+2025-09-11 20:17:34 - Bot started
+2025-09-11 20:17:34 - Bot restarted
+2025-09-11 20:19:45 - Bot đã thoát với mã: 0
+2025-09-11 20:19:45 - Failed to stop bot: kill ESRCH
+2025-09-11 20:19:46 - Bot started
+2025-09-11 20:19:46 - Bot restarted
+2025-09-11 20:21:54 - Bot đã thoát với mã: 0
+2025-09-11 20:21:54 - Failed to stop bot: kill ESRCH
+2025-09-11 20:21:55 - Bot started
+2025-09-11 20:21:55 - Bot restarted
+2025-09-11 20:22:28 - Bot đã thoát với mã: 0
+2025-09-11 20:22:28 - Failed to stop bot: kill ESRCH
+2025-09-11 20:22:29 - Bot started
+2025-09-11 20:22:29 - Bot restarted
+2025-09-11 20:26:11 - Bot đã thoát với mã: 0
+2025-09-11 20:26:11 - Failed to stop bot: kill ESRCH
+2025-09-11 20:26:12 - Bot started
+2025-09-11 20:26:12 - Bot restarted
+2025-09-11 20:28:33 - Bot đã thoát với mã: 0
+2025-09-11 20:28:34 - Failed to stop bot: kill ESRCH
+2025-09-11 20:28:35 - Bot started
+2025-09-11 20:28:35 - Bot restarted
+2025-09-11 20:32:39 - Bot đã thoát với mã: 0
+2025-09-11 20:32:39 - Failed to stop bot: kill ESRCH
+2025-09-11 20:32:40 - Bot started
+2025-09-11 20:32:40 - Bot restarted
+2025-09-11 20:37:01 - Bot đã thoát với mã: 0
+2025-09-11 20:37:01 - Failed to stop bot: kill ESRCH
+2025-09-11 20:37:02 - Bot started
+2025-09-11 20:37:02 - Bot restarted
+2025-09-11 20:38:30 - Bot đã thoát với mã: 0
+2025-09-11 20:38:30 - Failed to stop bot: kill ESRCH
+2025-09-11 20:38:31 - Bot started
+2025-09-11 20:38:31 - Bot restarted
+2025-09-11 20:43:50 - Bot đã thoát với mã: 0
+2025-09-11 20:43:50 - Failed to stop bot: kill ESRCH
+2025-09-11 20:43:51 - Bot started
+2025-09-11 20:43:51 - Bot restarted
+2025-09-11 20:45:09 - Bot đã thoát với mã: 0
+2025-09-11 20:45:09 - Failed to stop bot: kill ESRCH
+2025-09-11 20:45:10 - Bot started
+2025-09-11 20:45:10 - Bot restarted
+2025-09-11 20:46:32 - Bot đã thoát với mã: 0
+2025-09-11 20:46:32 - Failed to stop bot: kill ESRCH
+2025-09-11 20:46:33 - Bot started
+2025-09-11 20:46:33 - Bot restarted
+2025-09-11 20:52:07 - Bot đã thoát với mã: 0
+2025-09-11 20:52:07 - Failed to stop bot: kill ESRCH
+2025-09-11 20:52:08 - Bot started
+2025-09-11 20:52:08 - Bot restarted
+2025-09-11 20:54:33 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/info-service/group-info.js:59:21)
+    at async messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:164:21)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-11 20:54:33 - Bot đã thoát với mã: 0
+2025-09-11 20:54:33 - Failed to stop bot: kill ESRCH
+2025-09-11 20:54:34 - Bot started
+2025-09-11 20:54:34 - Bot restarted
+2025-09-11 20:59:27 - Bot đã thoát với mã: 0
+2025-09-11 20:59:27 - Failed to stop bot: kill ESRCH
+2025-09-11 20:59:28 - Bot started
+2025-09-11 20:59:28 - Bot restarted
+2025-09-11 21:08:44 - Bot đã thoát với mã: 0
+2025-09-11 21:08:44 - Failed to stop bot: kill ESRCH
+2025-09-11 21:08:45 - Bot started
+2025-09-11 21:08:45 - Bot restarted
+2025-09-11 21:19:34 - Bot đã thoát với mã: 0
+2025-09-11 21:19:34 - Failed to stop bot: kill ESRCH
+2025-09-11 21:19:35 - Bot started
+2025-09-11 21:19:35 - Bot restarted
+2025-09-11 21:22:03 - Bot đã thoát với mã: 0
+2025-09-11 21:22:03 - Failed to stop bot: kill ESRCH
+2025-09-11 21:22:04 - Bot started
+2025-09-11 21:22:04 - Bot restarted
+2025-09-11 21:25:14 - Bot đã thoát với mã: 0
+2025-09-11 21:25:14 - Failed to stop bot: kill ESRCH
+2025-09-11 21:25:15 - Bot started
+2025-09-11 21:25:15 - Bot restarted
+2025-09-11 21:28:28 - Bot đã thoát với mã: 0
+2025-09-11 21:28:28 - Failed to stop bot: kill ESRCH
+2025-09-11 21:28:29 - Bot started
+2025-09-11 21:28:29 - Bot restarted
+2025-09-11 21:29:29 - Bot đã thoát với mã: 0
+2025-09-11 21:29:29 - Failed to stop bot: kill ESRCH
+2025-09-11 21:29:30 - Bot started
+2025-09-11 21:29:30 - Bot restarted
+2025-09-11 21:31:03 - Bot đã thoát với mã: 0
+2025-09-11 21:31:03 - Failed to stop bot: kill ESRCH
+2025-09-11 21:31:04 - Bot started
+2025-09-11 21:31:04 - Bot restarted
+2025-09-11 21:33:26 - Bot đã thoát với mã: 0
+2025-09-11 21:33:26 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:27 - Bot started
+2025-09-11 21:33:27 - Bot restarted
+2025-09-11 21:33:28 - Bot đã thoát với mã: 1
+2025-09-11 21:33:28 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:29 - Bot started
+2025-09-11 21:33:29 - Bot restarted
+2025-09-11 21:33:30 - Bot đã thoát với mã: 1
+2025-09-11 21:33:30 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:31 - Bot started
+2025-09-11 21:33:31 - Bot restarted
+2025-09-11 21:33:32 - Bot đã thoát với mã: 1
+2025-09-11 21:33:32 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:33 - Bot started
+2025-09-11 21:33:33 - Bot restarted
+2025-09-11 21:33:34 - Bot đã thoát với mã: 1
+2025-09-11 21:33:34 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:35 - Bot started
+2025-09-11 21:33:35 - Bot restarted
+2025-09-11 21:33:35 - Bot đã thoát với mã: 1
+2025-09-11 21:33:35 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:37 - Bot started
+2025-09-11 21:33:37 - Bot restarted
+2025-09-11 21:33:37 - Bot đã thoát với mã: 1
+2025-09-11 21:33:37 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:38 - Bot started
+2025-09-11 21:33:38 - Bot restarted
+2025-09-11 21:33:39 - Bot đã thoát với mã: 1
+2025-09-11 21:33:39 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:40 - Bot started
+2025-09-11 21:33:40 - Bot restarted
+2025-09-11 21:33:41 - Bot đã thoát với mã: 1
+2025-09-11 21:33:41 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:42 - Bot started
+2025-09-11 21:33:42 - Bot restarted
+2025-09-11 21:33:43 - Bot đã thoát với mã: 1
+2025-09-11 21:33:43 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:44 - Bot started
+2025-09-11 21:33:44 - Bot restarted
+2025-09-11 21:33:45 - Bot đã thoát với mã: 1
+2025-09-11 21:33:45 - Failed to stop bot: kill ESRCH
+2025-09-11 21:33:46 - Bot started
+2025-09-11 21:33:46 - Bot restarted
+2025-09-11 21:33:46 - Bot đã thoát với mã: 1
+2025-09-11 21:33:46 - Failed to stop bot: kill ESRCH
+2025-09-11 21:34:54 - Bot started
+2025-09-11 21:34:55 - Bot đã thoát với mã: 1
+2025-09-11 21:34:55 - Failed to stop bot: kill ESRCH
+2025-09-11 21:34:56 - Bot started
+2025-09-11 21:34:56 - Bot restarted
+2025-09-11 21:34:56 - Bot đã thoát với mã: 1
+2025-09-11 21:34:56 - Failed to stop bot: kill ESRCH
+2025-09-11 21:34:57 - Bot started
+2025-09-11 21:34:57 - Bot restarted
+2025-09-11 21:34:58 - Bot đã thoát với mã: 1
+2025-09-11 21:34:58 - Failed to stop bot: kill ESRCH
+2025-09-11 21:34:59 - Bot started
+2025-09-11 21:34:59 - Bot restarted
+2025-09-11 21:36:15 - Bot đã thoát với mã: 0
+2025-09-11 21:36:15 - Failed to stop bot: kill ESRCH
+2025-09-11 21:36:16 - Bot started
+2025-09-11 21:36:16 - Bot restarted
+2025-09-11 21:44:05 - Bot đã thoát với mã: 3221225786
+2025-09-11 21:44:05 - Failed to stop bot: kill ESRCH
+2025-09-11 21:44:06 - Bot started
+2025-09-11 21:44:06 - Bot restarted
+2025-09-11 21:48:10 - Bot đã thoát với mã: 3221225786
+2025-09-11 21:48:10 - Failed to stop bot: kill ESRCH
+2025-09-11 21:48:11 - Bot started
+2025-09-11 21:48:11 - Bot restarted
+2025-09-11 21:49:46 - Bot đã thoát với mã: 3221225786
+2025-09-11 21:49:46 - Failed to stop bot: kill ESRCH
+2025-09-11 21:49:47 - Bot started
+2025-09-11 21:49:47 - Bot restarted
+2025-09-11 21:57:29 - Bot đã thoát với mã: 3221225786
+2025-09-11 21:57:29 - Failed to stop bot: kill ESRCH
+2025-09-11 21:57:30 - Bot started
+2025-09-11 21:57:30 - Bot restarted
+2025-09-11 21:58:47 - Bot đã thoát với mã: 3221225786
+2025-09-11 21:58:47 - Failed to stop bot: kill ESRCH
+2025-09-11 21:58:48 - Bot started
+2025-09-11 21:58:48 - Bot restarted
+2025-09-11 21:59:06 - Bot started
+2025-09-11 22:03:41 - Bot đã thoát với mã: 3221225786
+2025-09-11 22:03:41 - Failed to stop bot: kill ESRCH
+2025-09-11 22:03:42 - Bot started
+2025-09-11 22:03:42 - Bot restarted
+2025-09-11 22:27:34 - Bot đã thoát với mã: 3221225786
+2025-09-11 22:27:34 - Failed to stop bot: kill ESRCH
+2025-09-11 22:27:35 - Bot started
+2025-09-11 22:27:35 - Bot restarted
+2025-09-11 22:27:35 - Bot đã thoát với mã: 1
+2025-09-11 22:27:35 - Failed to stop bot: kill ESRCH
+2025-09-11 22:27:36 - Bot started
+2025-09-11 22:27:36 - Bot restarted
+2025-09-11 22:27:37 - Bot đã thoát với mã: 1
+2025-09-11 22:27:37 - Failed to stop bot: kill ESRCH
+2025-09-11 22:27:38 - Bot started
+2025-09-11 22:27:38 - Bot restarted
+2025-09-11 22:27:39 - Bot đã thoát với mã: 1
+2025-09-11 22:27:39 - Failed to stop bot: kill ESRCH
+2025-09-11 22:27:40 - Bot started
+2025-09-11 22:27:40 - Bot restarted
+2025-09-11 22:27:41 - Bot đã thoát với mã: 1
+2025-09-11 22:27:41 - Failed to stop bot: kill ESRCH
+2025-09-11 22:27:42 - Bot started
+2025-09-11 22:27:42 - Bot restarted
+2025-09-11 22:27:43 - Bot đã thoát với mã: 1
+2025-09-11 22:27:43 - Failed to stop bot: kill ESRCH
+2025-09-11 22:27:44 - Bot started
+2025-09-11 22:27:44 - Bot restarted
+2025-09-11 22:27:45 - Bot đã thoát với mã: 1
+2025-09-11 22:27:45 - Failed to stop bot: kill ESRCH
+2025-09-11 22:27:46 - Bot started
+2025-09-11 22:27:46 - Bot restarted
+2025-09-11 22:28:35 - Bot started
+2025-09-11 22:33:31 - Bot đã thoát với mã: 3221225786
+2025-09-11 22:33:31 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:32 - Bot started
+2025-09-11 22:33:32 - Bot restarted
+2025-09-11 22:33:33 - Bot đã thoát với mã: 1
+2025-09-11 22:33:33 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:34 - Bot started
+2025-09-11 22:33:34 - Bot restarted
+2025-09-11 22:33:35 - Bot đã thoát với mã: 1
+2025-09-11 22:33:35 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:36 - Bot started
+2025-09-11 22:33:36 - Bot restarted
+2025-09-11 22:33:37 - Bot đã thoát với mã: 1
+2025-09-11 22:33:37 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:38 - Bot started
+2025-09-11 22:33:38 - Bot restarted
+2025-09-11 22:33:38 - Bot đã thoát với mã: 1
+2025-09-11 22:33:38 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:39 - Bot started
+2025-09-11 22:33:39 - Bot restarted
+2025-09-11 22:33:40 - Bot đã thoát với mã: 1
+2025-09-11 22:33:40 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:41 - Bot started
+2025-09-11 22:33:41 - Bot restarted
+2025-09-11 22:33:42 - Bot đã thoát với mã: 1
+2025-09-11 22:33:42 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:43 - Bot started
+2025-09-11 22:33:43 - Bot restarted
+2025-09-11 22:33:44 - Bot đã thoát với mã: 1
+2025-09-11 22:33:44 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:45 - Bot started
+2025-09-11 22:33:45 - Bot restarted
+2025-09-11 22:33:46 - Bot đã thoát với mã: 1
+2025-09-11 22:33:46 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:47 - Bot started
+2025-09-11 22:33:47 - Bot restarted
+2025-09-11 22:33:47 - Bot đã thoát với mã: 1
+2025-09-11 22:33:47 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:48 - Bot started
+2025-09-11 22:33:48 - Bot restarted
+2025-09-11 22:33:49 - Bot đã thoát với mã: 1
+2025-09-11 22:33:49 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:50 - Bot started
+2025-09-11 22:33:50 - Bot restarted
+2025-09-11 22:33:51 - Bot đã thoát với mã: 1
+2025-09-11 22:33:51 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:52 - Bot started
+2025-09-11 22:33:52 - Bot restarted
+2025-09-11 22:33:53 - Bot đã thoát với mã: 1
+2025-09-11 22:33:53 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:54 - Bot started
+2025-09-11 22:33:54 - Bot restarted
+2025-09-11 22:33:54 - Bot đã thoát với mã: 1
+2025-09-11 22:33:54 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:55 - Bot started
+2025-09-11 22:33:55 - Bot restarted
+2025-09-11 22:33:56 - Bot đã thoát với mã: 1
+2025-09-11 22:33:56 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:57 - Bot started
+2025-09-11 22:33:57 - Bot restarted
+2025-09-11 22:33:58 - Bot đã thoát với mã: 1
+2025-09-11 22:33:58 - Failed to stop bot: kill ESRCH
+2025-09-11 22:33:59 - Bot started
+2025-09-11 22:33:59 - Bot restarted
+2025-09-11 22:34:00 - Bot đã thoát với mã: 1
+2025-09-11 22:34:00 - Failed to stop bot: kill ESRCH
+2025-09-11 22:35:57 - Bot started
+2025-09-11 22:59:57 - Bot đã thoát với mã: 3221225786
+2025-09-11 22:59:57 - Failed to stop bot: kill ESRCH
+2025-09-11 22:59:58 - Bot started
+2025-09-11 22:59:58 - Bot restarted
+2025-09-11 23:14:52 - Bot đã thoát với mã: 1
+2025-09-11 23:14:52 - Failed to stop bot: kill ESRCH
+2025-09-11 23:14:53 - Bot started
+2025-09-11 23:14:53 - Bot restarted
+2025-09-11 23:25:07 - Bot đã thoát với mã: 1
+2025-09-11 23:25:07 - Failed to stop bot: kill ESRCH
+2025-09-11 23:25:08 - Bot started
+2025-09-11 23:25:08 - Bot restarted
+2025-09-11 23:30:22 - Bot đã thoát với mã: 1
+2025-09-11 23:30:22 - Failed to stop bot: kill ESRCH
+2025-09-11 23:30:23 - Bot started
+2025-09-11 23:30:23 - Bot restarted
+2025-09-12 01:57:47 - Bot đã thoát với mã: 3221225786
+2025-09-12 01:57:47 - Failed to stop bot: kill ESRCH
+2025-09-12 01:57:48 - Bot started
+2025-09-12 01:57:48 - Bot restarted
+2025-09-12 12:20:37 - Bot đã thoát với mã: 0
+2025-09-12 12:20:37 - Failed to stop bot: kill ESRCH
+2025-09-12 12:20:38 - Bot started
+2025-09-12 12:20:38 - Bot restarted
+2025-09-12 12:27:24 - Bot đã thoát với mã: 1
+2025-09-12 12:27:24 - Failed to stop bot: kill ESRCH
+2025-09-12 12:27:25 - Bot started
+2025-09-12 12:27:25 - Bot restarted
+2025-09-12 12:52:45 - Bot đã thoát với mã: 3221225786
+2025-09-12 12:52:45 - Failed to stop bot: kill ESRCH
+2025-09-12 12:52:46 - Bot started
+2025-09-12 12:52:46 - Bot restarted
+2025-09-12 12:54:56 - Bot đã thoát với mã: 3221225786
+2025-09-12 12:54:56 - Failed to stop bot: kill ESRCH
+2025-09-12 12:54:57 - Bot started
+2025-09-12 12:54:57 - Bot restarted
+2025-09-12 13:22:49 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:22:49 - Failed to stop bot: kill ESRCH
+2025-09-12 13:22:50 - Bot started
+2025-09-12 13:22:50 - Bot restarted
+2025-09-12 13:26:37 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:26:37 - Failed to stop bot: kill ESRCH
+2025-09-12 13:26:38 - Bot started
+2025-09-12 13:26:38 - Bot restarted
+2025-09-12 13:35:27 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:35:27 - Failed to stop bot: kill ESRCH
+2025-09-12 13:35:28 - Bot started
+2025-09-12 13:35:28 - Bot restarted
+2025-09-12 13:48:28 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:48:28 - Failed to stop bot: kill ESRCH
+2025-09-12 13:48:29 - Bot started
+2025-09-12 13:48:29 - Bot restarted
+2025-09-12 13:51:53 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:51:53 - Failed to stop bot: kill ESRCH
+2025-09-12 13:51:54 - Bot started
+2025-09-12 13:51:54 - Bot restarted
+2025-09-12 13:52:40 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:52:40 - Failed to stop bot: kill ESRCH
+2025-09-12 13:52:41 - Bot started
+2025-09-12 13:52:41 - Bot restarted
+2025-09-12 13:54:01 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:54:01 - Failed to stop bot: kill ESRCH
+2025-09-12 13:54:02 - Bot started
+2025-09-12 13:54:02 - Bot restarted
+2025-09-12 13:58:04 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:58:04 - Failed to stop bot: kill ESRCH
+2025-09-12 13:58:05 - Bot started
+2025-09-12 13:58:05 - Bot restarted
+2025-09-12 13:59:11 - Bot đã thoát với mã: 3221225786
+2025-09-12 13:59:11 - Failed to stop bot: kill ESRCH
+2025-09-12 13:59:12 - Bot started
+2025-09-12 13:59:12 - Bot restarted
+2025-09-12 14:01:27 - Bot đã thoát với mã: 3221225786
+2025-09-12 14:01:27 - Failed to stop bot: kill ESRCH
+2025-09-12 14:01:28 - Bot started
+2025-09-12 14:01:28 - Bot restarted
+2025-09-12 14:02:52 - Bot đã thoát với mã: 3221225786
+2025-09-12 14:02:52 - Failed to stop bot: kill ESRCH
+2025-09-12 14:02:53 - Bot started
+2025-09-12 14:02:53 - Bot restarted
+2025-09-12 14:04:24 - Bot đã thoát với mã: 3221225786
+2025-09-12 14:04:24 - Failed to stop bot: kill ESRCH
+2025-09-12 14:04:25 - Bot started
+2025-09-12 14:04:25 - Bot restarted
+2025-09-12 14:08:10 - Bot đã thoát với mã: 3221225786
+2025-09-12 14:08:10 - Failed to stop bot: kill ESRCH
+2025-09-12 14:08:11 - Bot started
+2025-09-12 14:08:11 - Bot restarted
+2025-09-12 14:19:52 - Bot đã thoát với mã: 3221225786
+2025-09-12 14:19:52 - Failed to stop bot: kill ESRCH
+2025-09-12 14:19:53 - Bot started
+2025-09-12 14:19:53 - Bot restarted
+2025-09-12 15:02:59 - Bot đã thoát với mã: 0
+2025-09-12 15:02:59 - Failed to stop bot: kill ESRCH
+2025-09-12 15:03:00 - Bot started
+2025-09-12 15:03:00 - Bot restarted
+2025-09-12 15:04:41 - Bot đã thoát với mã: 3221225786
+2025-09-12 15:04:41 - Failed to stop bot: kill ESRCH
+2025-09-12 15:04:42 - Bot started
+2025-09-12 15:04:42 - Bot restarted
+2025-09-12 15:04:43 - Bot đã thoát với mã: 1
+2025-09-12 15:04:43 - Failed to stop bot: kill ESRCH
+2025-09-12 15:04:44 - Bot started
+2025-09-12 15:04:44 - Bot restarted
+2025-09-12 15:04:46 - Bot đã thoát với mã: 1
+2025-09-12 15:04:46 - Failed to stop bot: kill ESRCH
+2025-09-12 15:04:47 - Bot started
+2025-09-12 15:04:47 - Bot restarted
+2025-09-12 15:04:48 - Bot đã thoát với mã: 1
+2025-09-12 15:04:48 - Failed to stop bot: kill ESRCH
+2025-09-12 15:04:49 - Bot started
+2025-09-12 15:04:49 - Bot restarted
+2025-09-12 15:04:50 - Bot đã thoát với mã: 1
+2025-09-12 15:04:50 - Failed to stop bot: kill ESRCH
+2025-09-12 15:04:51 - Bot started
+2025-09-12 15:04:51 - Bot restarted
+2025-09-12 15:04:53 - Bot đã thoát với mã: 1
+2025-09-12 15:04:53 - Failed to stop bot: kill ESRCH
+2025-09-12 15:08:02 - Bot started
+2025-09-12 15:09:20 - Bot đã thoát với mã: 3221225786
+2025-09-12 15:09:20 - Failed to stop bot: kill ESRCH
+2025-09-12 15:09:21 - Bot started
+2025-09-12 15:09:21 - Bot restarted
+2025-09-12 15:22:10 - Bot đã thoát với mã: 3221225786
+2025-09-12 15:22:10 - Failed to stop bot: kill ESRCH
+2025-09-12 15:22:11 - Bot started
+2025-09-12 15:22:11 - Bot restarted
+2025-09-12 15:23:06 - Bot đã thoát với mã: 3221225786
+2025-09-12 15:23:06 - Failed to stop bot: kill ESRCH
+2025-09-12 15:23:07 - Bot started
+2025-09-12 15:23:07 - Bot restarted
+2025-09-12 15:56:09 - Bot đã thoát với mã: 3221225786
+2025-09-12 15:56:09 - Failed to stop bot: kill ESRCH
+2025-09-12 15:56:10 - Bot started
+2025-09-12 15:56:10 - Bot restarted
+2025-09-12 15:59:45 - Bot đã thoát với mã: 3221225786
+2025-09-12 15:59:45 - Failed to stop bot: kill ESRCH
+2025-09-12 15:59:46 - Bot started
+2025-09-12 15:59:46 - Bot restarted
+2025-09-12 17:59:57 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: sendMessageWarningRequest is not defined
+Nội Dung Lỗi: ReferenceError: sendMessageWarningRequest is not defined
+    at checkReplySelectionsMapData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/api-crawl/index.js:58:7)
+    at handleOnReplyFromUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/service.js:81:13)
+    at messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:215:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-12 18:27:17 - Bot đã thoát với mã: 0
+2025-09-12 18:27:17 - Failed to stop bot: kill ESRCH
+2025-09-12 18:27:18 - Bot started
+2025-09-12 18:27:18 - Bot restarted
+2025-09-12 18:37:47 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: sendMessageWarningRequest is not defined
+Nội Dung Lỗi: ReferenceError: sendMessageWarningRequest is not defined
+    at checkReplySelectionsMapData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/api-crawl/index.js:58:7)
+    at handleOnReplyFromUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/service.js:81:13)
+    at messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:215:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-12 18:38:42 - Bot đã thoát với mã: 0
+2025-09-12 18:38:42 - Failed to stop bot: kill ESRCH
+2025-09-12 18:38:43 - Bot started
+2025-09-12 18:38:43 - Bot restarted
+2025-09-12 18:48:21 - Bot đã thoát với mã: 0
+2025-09-12 18:48:21 - Failed to stop bot: kill ESRCH
+2025-09-12 18:48:22 - Bot started
+2025-09-12 18:48:22 - Bot restarted
+2025-09-12 19:05:19 - Bot đã thoát với mã: 3221225786
+2025-09-12 19:05:19 - Failed to stop bot: kill ESRCH
+2025-09-12 19:05:20 - Bot started
+2025-09-12 19:05:20 - Bot restarted
+2025-09-12 19:09:26 - Bot đã thoát với mã: 3221225786
+2025-09-12 19:09:26 - Failed to stop bot: kill ESRCH
+2025-09-12 19:09:27 - Bot started
+2025-09-12 19:09:27 - Bot restarted
+2025-09-12 19:09:30 - Bot đã thoát với mã: 3221225786
+2025-09-12 19:09:30 - Failed to stop bot: kill ESRCH
+2025-09-12 19:09:31 - Bot started
+2025-09-12 19:09:31 - Bot restarted
+2025-09-12 20:31:00 - Bot started
+2025-09-12 20:44:02 - Bot đã thoát với mã: 0
+2025-09-12 20:44:02 - Failed to stop bot: kill ESRCH
+2025-09-12 20:44:03 - Bot started
+2025-09-12 20:44:03 - Bot restarted
+2025-09-12 20:56:03 - Bot đã thoát với mã: 3221225786
+2025-09-12 20:56:03 - Failed to stop bot: kill ESRCH
+2025-09-12 20:56:04 - Bot started
+2025-09-12 20:56:04 - Bot restarted
+2025-09-12 20:56:04 - Bot đã thoát với mã: 1
+2025-09-12 20:56:04 - Failed to stop bot: kill ESRCH
+2025-09-12 20:56:05 - Bot started
+2025-09-12 20:56:05 - Bot restarted
+2025-09-12 20:56:06 - Bot đã thoát với mã: 1
+2025-09-12 20:56:06 - Failed to stop bot: kill ESRCH
+2025-09-12 20:56:07 - Bot started
+2025-09-12 20:56:07 - Bot restarted
+2025-09-12 20:56:08 - Bot đã thoát với mã: 1
+2025-09-12 20:56:08 - Failed to stop bot: kill ESRCH
+2025-09-12 20:57:10 - Bot started
+2025-09-12 21:03:40 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:03:40 - Failed to stop bot: kill ESRCH
+2025-09-12 21:03:41 - Bot started
+2025-09-12 21:03:41 - Bot restarted
+2025-09-12 21:06:13 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:06:13 - Failed to stop bot: kill ESRCH
+2025-09-12 21:06:14 - Bot started
+2025-09-12 21:06:14 - Bot restarted
+2025-09-12 21:08:45 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:08:45 - Failed to stop bot: kill ESRCH
+2025-09-12 21:08:46 - Bot started
+2025-09-12 21:08:46 - Bot restarted
+2025-09-12 21:11:39 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:11:39 - Failed to stop bot: kill ESRCH
+2025-09-12 21:11:40 - Bot started
+2025-09-12 21:11:40 - Bot restarted
+2025-09-12 21:14:30 - Bot đã thoát với mã: 0
+2025-09-12 21:14:30 - Failed to stop bot: kill ESRCH
+2025-09-12 21:14:31 - Bot started
+2025-09-12 21:14:31 - Bot restarted
+2025-09-12 21:18:17 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:18:17 - Failed to stop bot: kill ESRCH
+2025-09-12 21:18:18 - Bot started
+2025-09-12 21:18:18 - Bot restarted
+2025-09-12 21:21:41 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:21:41 - Failed to stop bot: kill ESRCH
+2025-09-12 21:21:42 - Bot started
+2025-09-12 21:21:42 - Bot restarted
+2025-09-12 21:24:36 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:24:36 - Failed to stop bot: kill ESRCH
+2025-09-12 21:24:37 - Bot started
+2025-09-12 21:24:37 - Bot restarted
+2025-09-12 21:25:08 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:25:08 - Failed to stop bot: kill ESRCH
+2025-09-12 21:25:09 - Bot started
+2025-09-12 21:25:09 - Bot restarted
+2025-09-12 21:25:43 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:25:43 - Failed to stop bot: kill ESRCH
+2025-09-12 21:25:44 - Bot started
+2025-09-12 21:25:44 - Bot restarted
+2025-09-12 21:26:11 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:26:11 - Failed to stop bot: kill ESRCH
+2025-09-12 21:26:12 - Bot started
+2025-09-12 21:26:12 - Bot restarted
+2025-09-12 21:27:00 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:27:00 - Failed to stop bot: kill ESRCH
+2025-09-12 21:27:01 - Bot started
+2025-09-12 21:27:01 - Bot restarted
+2025-09-12 21:28:54 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:28:54 - Failed to stop bot: kill ESRCH
+2025-09-12 21:28:55 - Bot started
+2025-09-12 21:28:55 - Bot restarted
+2025-09-12 21:29:42 - Bot đã thoát với mã: 0
+2025-09-12 21:29:42 - Failed to stop bot: kill ESRCH
+2025-09-12 21:29:43 - Bot started
+2025-09-12 21:29:43 - Bot restarted
+2025-09-12 21:30:08 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:30:08 - Failed to stop bot: kill ESRCH
+2025-09-12 21:30:09 - Bot started
+2025-09-12 21:30:09 - Bot restarted
+2025-09-12 21:32:03 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:32:03 - Failed to stop bot: kill ESRCH
+2025-09-12 21:32:04 - Bot started
+2025-09-12 21:32:04 - Bot restarted
+2025-09-12 21:32:43 - Bot đã thoát với mã: 3221225786
+2025-09-12 21:32:43 - Failed to stop bot: kill ESRCH
+2025-09-12 21:32:44 - Bot started
+2025-09-12 21:32:44 - Bot restarted
+2025-09-12 21:37:47 - Bot đã thoát với mã: 0
+2025-09-12 21:37:47 - Failed to stop bot: kill ESRCH
+2025-09-12 21:37:48 - Bot started
+2025-09-12 21:37:48 - Bot restarted
+2025-09-12 22:43:28 - Bot đã thoát với mã: 3221225786
+2025-09-12 22:43:28 - Failed to stop bot: kill ESRCH
+2025-09-12 22:43:29 - Bot started
+2025-09-12 22:43:29 - Bot restarted
+2025-09-12 23:15:33 - Bot đã thoát với mã: 3221225786
+2025-09-12 23:15:33 - Failed to stop bot: kill ESRCH
+2025-09-12 23:15:34 - Bot started
+2025-09-12 23:15:34 - Bot restarted
+2025-09-12 23:42:25 - Bot đã thoát với mã: 3221225786
+2025-09-12 23:42:25 - Failed to stop bot: kill ESRCH
+2025-09-12 23:42:26 - Bot started
+2025-09-12 23:42:26 - Bot restarted
+2025-09-12 23:44:14 - Bot đã thoát với mã: 3221225786
+2025-09-12 23:44:14 - Failed to stop bot: kill ESRCH
+2025-09-12 23:44:15 - Bot started
+2025-09-12 23:44:15 - Bot restarted
+2025-09-12 23:46:33 - Bot đã thoát với mã: 3221225786
+2025-09-12 23:46:33 - Failed to stop bot: kill ESRCH
+2025-09-12 23:46:34 - Bot started
+2025-09-12 23:46:34 - Bot restarted
+2025-09-13 09:11:26 - Bot started
+2025-09-13 09:45:46 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/info-service/group-info.js:59:21)
+    at async messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:164:21)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-13 10:37:39 - Bot đã thoát với mã: 0
+2025-09-13 10:37:39 - Failed to stop bot: kill ESRCH
+2025-09-13 10:37:40 - Bot started
+2025-09-13 10:37:40 - Bot restarted
+2025-09-13 11:10:27 - Bot đã thoát với mã: 0
+2025-09-13 11:10:27 - Failed to stop bot: kill ESRCH
+2025-09-13 11:10:28 - Bot started
+2025-09-13 11:10:28 - Bot restarted
+2025-09-13 11:15:24 - Bot đã thoát với mã: 0
+2025-09-13 11:15:24 - Failed to stop bot: kill ESRCH
+2025-09-13 11:15:25 - Bot started
+2025-09-13 11:15:25 - Bot restarted
+2025-09-13 11:17:50 - Bot đã thoát với mã: 0
+2025-09-13 11:17:50 - Failed to stop bot: kill ESRCH
+2025-09-13 11:17:51 - Bot started
+2025-09-13 11:17:51 - Bot restarted
+2025-09-13 11:22:01 - Bot đã thoát với mã: 0
+2025-09-13 11:22:01 - Failed to stop bot: kill ESRCH
+2025-09-13 11:22:02 - Bot started
+2025-09-13 11:22:02 - Bot restarted
+2025-09-13 13:39:40 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/info-service/group-info.js:59:21)
+    at async messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:164:21)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-13 13:42:05 - Bot đã thoát với mã: 0
+2025-09-13 13:42:05 - Failed to stop bot: kill ESRCH
+2025-09-13 13:42:06 - Bot started
+2025-09-13 13:42:06 - Bot restarted
+2025-09-13 13:46:13 - Bot đã thoát với mã: 0
+2025-09-13 13:46:13 - Failed to stop bot: kill ESRCH
+2025-09-13 13:46:14 - Bot started
+2025-09-13 13:46:14 - Bot restarted
+2025-09-13 19:52:12 - Bot đã thoát với mã: 1
+2025-09-13 19:52:12 - Failed to stop bot: kill ESRCH
+2025-09-13 19:52:13 - Bot started
+2025-09-13 19:52:13 - Bot restarted
+2025-09-14 00:10:36 - Bot đã thoát với mã: 3221225786
+2025-09-14 00:10:36 - Failed to stop bot: kill ESRCH
+2025-09-14 00:10:37 - Bot started
+2025-09-14 00:10:37 - Bot restarted
+2025-09-14 11:57:13 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/service-dqt/info-service/group-info.js:59:21)
+    at async messagesUser (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/automations/event-send-msg.js:164:21)
+    at async Listener.<anonymous> (file:///C:/Users/Administrator/Downloads/HHH_BOT/HHH_BOT/src/index.js:165:5)
+2025-09-14 17:40:14 - Bot started
+2025-09-14 17:40:19 - Bot đã thoát với mã: 1
+2025-09-14 17:40:19 - Failed to stop bot: kill ESRCH
+2025-09-14 17:40:20 - Bot started
+2025-09-14 17:40:20 - Bot restarted
+2025-09-14 17:40:23 - Bot đã thoát với mã: 3221225786
+2025-09-14 17:40:23 - Failed to stop bot: kill ESRCH
+2025-09-14 17:40:24 - Bot started
+2025-09-14 17:40:24 - Bot restarted
+2025-09-14 17:40:34 - Bot đã thoát với mã: 3221225786
+2025-09-14 17:40:34 - Failed to stop bot: kill ESRCH
+2025-09-14 17:40:35 - Bot started
+2025-09-14 17:40:35 - Bot restarted
+2025-10-12 00:19:11 - Bot started
+2025-10-12 00:19:13 - Bot đã thoát với mã: 1
+2025-10-12 00:19:13 - Failed to stop bot: kill ESRCH
+2025-10-12 00:19:14 - Bot started
+2025-10-12 00:19:14 - Bot restarted
+2025-10-12 00:19:15 - Bot đã thoát với mã: 1
+2025-10-12 00:19:15 - Failed to stop bot: kill ESRCH
+2025-10-12 00:20:14 - Bot started
+2025-10-12 00:20:20 - Bot đã thoát với mã: 1
+2025-10-12 00:20:20 - Failed to stop bot: kill ESRCH
+2025-10-12 00:20:21 - Bot started
+2025-10-12 00:20:21 - Bot restarted
+2025-10-12 00:21:50 - Bot started
+2025-10-12 00:22:18 - Bot đã thoát với mã: 1
+2025-10-12 00:22:18 - Failed to stop bot: kill ESRCH
+2025-10-12 00:22:19 - Bot started
+2025-10-12 00:22:19 - Bot restarted
+2025-10-12 00:23:01 - Bot đã thoát với mã: 1
+2025-10-12 00:23:01 - Failed to stop bot: kill ESRCH
+2025-10-12 00:23:02 - Bot started
+2025-10-12 00:23:02 - Bot restarted
+2025-10-12 00:25:22 - Bot đã thoát với mã: 1
+2025-10-12 00:25:22 - Failed to stop bot: kill ESRCH
+2025-10-12 00:25:23 - Bot started
+2025-10-12 00:25:23 - Bot restarted
+2025-10-12 00:36:08 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: handleAntiJoinLeaveCommand is not defined
+Nội Dung Lỗi: ReferenceError: handleAntiJoinLeaveCommand is not defined
+    at handleCommand (file:///E:/4.HHH_BOT/src/commands/command.js:912:9)
+    at async messagesUser (file:///E:/4.HHH_BOT/src/automations/event-send-msg.js:197:35)
+    at async Listener.<anonymous> (file:///E:/4.HHH_BOT/src/index.js:165:5)
+2025-10-12 00:36:32 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: deleteFile is not defined
+Nội Dung Lỗi: ReferenceError: deleteFile is not defined
+    at handleXnxxCommand (file:///E:/4.HHH_BOT/src/commands/lenh/xnxx.js:315:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async handleCommand (file:///E:/4.HHH_BOT/src/commands/command.js:777:9)
+    at async messagesUser (file:///E:/4.HHH_BOT/src/automations/event-send-msg.js:197:35)
+    at async Listener.<anonymous> (file:///E:/4.HHH_BOT/src/index.js:165:5)
+2025-10-12 00:39:12 - Bot đã thoát với mã: 1
+2025-10-12 00:39:12 - Failed to stop bot: kill ESRCH
+2025-10-12 00:39:13 - Bot started
+2025-10-12 00:39:13 - Bot restarted
+2025-10-12 00:40:54 - Bot đã thoát với mã: 3221225786
+2025-10-12 00:40:54 - Failed to stop bot: kill ESRCH
+2025-10-12 00:40:55 - Bot started
+2025-10-12 00:40:55 - Bot restarted

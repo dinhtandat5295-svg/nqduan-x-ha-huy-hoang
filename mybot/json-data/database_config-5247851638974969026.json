@@ -1,0 +1,11 @@
+{
+  "nameServer": "HA HUY HOANG",
+  "host": "localhost",
+  "user": "root",
+  "password": "",
+  "database": "5247851638974969026",
+  "port": 3306,
+  "tablePlayerZalo": "players_zalo",
+  "tableAccount": "account",
+  "dailyReward": 100000000000
+}

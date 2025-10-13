@@ -1,0 +1,20 @@
+{
+    "name": "4047295378691193404",
+    "configFilePath": "mybot/credentials/4047295378691193404.json",
+    "groupSettingsPath": "mybot/settings/groupSettings-4047295378691193404.json",
+    "adminFilePath": "mybot/configs/admins-4047295378691193404.json",
+    "commandFilePath": "mybot/json-data/command-4047295378691193404.json",
+    "MANAGER_FILE_PATH": "mybot/json-data/manager-4047295378691193404.json",
+    "DATA_GAME_FILE_PATH": "mybot/json-data/game_data-4047295378691193404.json",
+    "DATA_NT_PATH": "mybot/json-data/nong-trai-4047295378691193404.json",
+    "PROPHYLACTIC_CONFIG_PATH": "mybot/json-data/prophylactic-4047295378691193404.json",
+    "logDir": "logs/4047295378691193404",
+    "resourceDir": "assets/resources/4047295378691193404",
+    "tempDir": "assets/temp/4047295378691193404",
+    "dataGifPath": "assets/resources/gif/4047295378691193404",
+    "WEB_CONFIG_PATH": "mybot/json-data/web_config-4047295378691193404.json",
+    "webPort": "3337",
+    "databaseFile": "mybot/json-data/database_config-4047295378691193404.json",
+    "dataTrainingPath": "mybot/json-data/data_training-4047295378691193404.json",
+    "rankInfoPath": "mybot/json-data/rank_info-4047295378691193404.json"
+}

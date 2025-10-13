@@ -1,0 +1,64 @@
+{
+  "1950900204467277988": {
+    "nameGroup": "Giao Lưu Chia Sẻ Source 🤖",
+    "adminList": {},
+    "muteList": {
+      "2883791838559761587": {
+        "name": "L Q T",
+        "timeMute": -1
+      }
+    },
+    "activeBot": false,
+    "activeGame": false,
+    "welcomeGroup": false,
+    "byeGroup": false,
+    "antiSpam": false,
+    "filterBadWords": false,
+    "removeLinks": false,
+    "learnEnabled": false,
+    "replyEnabled": false,
+    "onlyText": false,
+    "memberApprove": false,
+    "antiNude": false,
+    "allowSticker": false,
+    "enableDownload": false,
+    "autoReplyCommand": false,
+    "whiteList": {},
+    "antiUndo": false,
+    "sendtext": false,
+    "removeTags": false,
+    "antiMention": false,
+    "enableSetup": false
+  },
+  "4800019973452006955": {
+    "nameGroup": "Tổ 2",
+    "adminList": {},
+    "muteList": {
+      "1492368829117396995": {
+        "name": "Trần Đức Thiên",
+        "timeMute": -1
+      }
+    },
+    "activeBot": false,
+    "activeGame": false,
+    "welcomeGroup": false,
+    "byeGroup": false,
+    "antiSpam": false,
+    "filterBadWords": true,
+    "removeLinks": false,
+    "learnEnabled": false,
+    "replyEnabled": false,
+    "onlyText": false,
+    "memberApprove": false,
+    "antiNude": false,
+    "allowSticker": false,
+    "enableDownload": false,
+    "autoReplyCommand": false,
+    "whiteList": {},
+    "antiUndo": false,
+    "sendtext": false,
+    "removeTags": false,
+    "antiMention": false,
+    "enableSetup": false
+  }
+}
